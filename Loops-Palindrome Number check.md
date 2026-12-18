@@ -39,4 +39,3 @@ Enter a number: 123
 Thus, the Python program to check whether a given number is a palindrome was successfully executed, and the output was verified.
 
 
-## Result
